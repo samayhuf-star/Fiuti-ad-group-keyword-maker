@@ -1,0 +1,5 @@
+{
+  "name": "Fitui - adgroup mixer/keywords single",
+  "description": "A tool to quickly generate ad group and keyword combinations from two lists of phrases for Google Ads campaigns. It also allows exporting the generated list to a CSV file compatible with Google Ads Editor.",
+  "requestFramePermissions": []
+}
